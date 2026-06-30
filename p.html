@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <h1>Our Menu</h1>
+    <nav>
+      <button onclick="displayAllProducts()">All</button>
+      <button onclick="displayProductsByCategory('Coffee')">Coffee</button>
+      <button onclick="displayProductsByCategory('Non Coffee')">Non Coffee</button>
+      <button onclick="displayProductsByCategory('Dessert')">Dessert</button>
+    </nav>
+    <div id="products" class="products-grid">
+    </div>
+    <div id="cart">
+      <h2>Cart</h2>
+      <p>Your cart is empty.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

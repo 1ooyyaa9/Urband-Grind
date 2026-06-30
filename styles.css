@@ -1,0 +1,124 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+
+#app {
+  max-width: 100%;
+  margin: auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  color: #5D4037;
+  font-family: "fredoka";
+  font-size: 2.5rem;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+nav button {
+  background-color: #795548;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background-color: #5D4037;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 items per row */
+    gap: 20px; /* Spasi antar elemen */
+    padding: 10px 20px; /* Menambahkan padding ke kanan dan kiri */
+    margin: 0 auto; /* Memastikan container grid berada di tengah */
+    max-width: 1200px; /* Membatasi lebar maksimal grid */
+  }
+  
+  @media (min-width: 768px) {
+    .products-grid {
+      grid-template-columns: repeat(3, 1fr); /* 3 items per row pada layar besar */
+    }
+  }
+  
+  .product {
+    border: 1px solid #ddd;
+    padding: 7px;
+    border-radius: 4px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box; /* Memastikan padding termasuk dalam dimensi elemen */
+  }
+  
+
+.product img {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.product h3 {
+  margin: 0 0 10px;
+  font-size: 1.2em;
+  text-align: center;
+}
+
+.product p {
+  margin: 5px 0;
+  text-align: center;
+}
+
+button {
+  background-color: #3E2723;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1B0000;
+}
+
+#cart {
+  margin-top: 20px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cart-item p {
+    flex: 1;
+    margin-right: 10px;
+}
+
+.cart-item button {
+  margin-left: 5px;
+}
